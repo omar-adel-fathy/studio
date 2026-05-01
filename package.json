@@ -1,0 +1,24 @@
+{
+    "name": "visualfram-studio",
+    "version": "1.0.0",
+    "description": "VisualFram Creative Studio - AI-native visual content and ecommerce automation",
+    "type": "module",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "NODE_ENV=development node server.js"
+    },
+    "keywords": [
+        "ai",
+        "creative",
+        "visual",
+        "automation",
+        "ecommerce"
+    ],
+    "author": "VisualFram",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2"
+    },
+    "devDependencies": {}
+}
